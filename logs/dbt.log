@@ -1,0 +1,156 @@
+[0m01:09:23.607262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A39D20DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A39D4FFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A39D4FDD0>]}
+
+
+============================== 01:09:23.610262 | ca5e948a-1d15-4e25-a0de-03691a044085 ==============================
+[0m01:09:23.610262 [info ] [MainThread]: Running with dbt=1.11.8
+[0m01:09:23.611260 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt ', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m01:09:23.701005 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ca5e948a-1d15-4e25-a0de-03691a044085', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A39E6F2D0>]}
+[0m01:09:23.717006 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m01:09:23.718005 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m01:09:23.719006 [debug] [MainThread]: Command `cli deps` succeeded at 01:09:23.719006 after 0.19 seconds
+[0m01:09:23.719006 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A39D20A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A38D1AB10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A39D4EC90>]}
+[0m01:09:23.720111 [debug] [MainThread]: Flushing usage events
+[0m01:09:25.246663 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:12:50.262333 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214052CD110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021405079A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214052CC990>]}
+
+
+============================== 01:12:50.265393 | 925fa28c-6993-4147-94df-88e50ee4c0fc ==============================
+[0m01:12:50.265393 [info ] [MainThread]: Running with dbt=1.11.8
+[0m01:12:50.266335 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m01:12:50.279392 [info ] [MainThread]: dbt version: 1.11.8
+[0m01:12:50.279392 [info ] [MainThread]: python version: 3.11.9
+[0m01:12:50.280334 [info ] [MainThread]: python path: C:\Users\ishah\AppData\Local\Programs\Python\Python311\python.exe
+[0m01:12:50.280334 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m01:12:50.556078 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m01:12:50.556078 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m01:12:50.557082 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m01:12:50.599088 [info ] [MainThread]: Using profiles dir at C:\Users\ishah\.dbt
+[0m01:12:50.600030 [info ] [MainThread]: Using profiles.yml file at C:\Users\ishah\.dbt\profiles.yml
+[0m01:12:50.600030 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\dbt_project.yml
+[0m01:12:50.601025 [info ] [MainThread]: adapter type: snowflake
+[0m01:12:50.602020 [info ] [MainThread]: adapter version: 1.11.4
+[0m01:12:50.678397 [info ] [MainThread]: Configuration:
+[0m01:12:50.679318 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m01:12:50.679318 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m01:12:50.680315 [info ] [MainThread]: Required dependencies:
+[0m01:12:50.680315 [debug] [MainThread]: Executing "git --help"
+[0m01:12:50.725472 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m01:12:50.725472 [debug] [MainThread]: STDERR: "b''"
+[0m01:12:50.726469 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m01:12:50.726469 [info ] [MainThread]: Connection:
+[0m01:12:50.727458 [info ] [MainThread]:   account: kohzkvu-fi62827
+[0m01:12:50.727458 [info ] [MainThread]:   user: SHAHID07
+[0m01:12:50.727458 [info ] [MainThread]:   database: dbt_db
+[0m01:12:50.728528 [info ] [MainThread]:   warehouse: dbt_wh
+[0m01:12:50.728528 [info ] [MainThread]:   role: dbt_role
+[0m01:12:50.729550 [info ] [MainThread]:   schema: dbt_ecommerce
+[0m01:12:50.729550 [info ] [MainThread]:   authenticator: None
+[0m01:12:50.729550 [info ] [MainThread]:   oauth_client_id: None
+[0m01:12:50.730524 [info ] [MainThread]:   query_tag: None
+[0m01:12:50.730524 [info ] [MainThread]:   client_session_keep_alive: False
+[0m01:12:50.730524 [info ] [MainThread]:   host: None
+[0m01:12:50.731528 [info ] [MainThread]:   port: None
+[0m01:12:50.731528 [info ] [MainThread]:   proxy_host: None
+[0m01:12:50.731528 [info ] [MainThread]:   proxy_port: None
+[0m01:12:50.732460 [info ] [MainThread]:   protocol: None
+[0m01:12:50.732460 [info ] [MainThread]:   connect_retries: 1
+[0m01:12:50.733462 [info ] [MainThread]:   connect_timeout: None
+[0m01:12:50.733462 [info ] [MainThread]:   retry_on_database_errors: False
+[0m01:12:50.733462 [info ] [MainThread]:   retry_all: False
+[0m01:12:50.734463 [info ] [MainThread]:   insecure_mode: False
+[0m01:12:50.734463 [info ] [MainThread]:   reuse_connections: True
+[0m01:12:50.735469 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m01:12:50.736463 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m01:12:50.737459 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m01:12:51.067768 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m01:12:51.124354 [debug] [MainThread]: Using snowflake connection "debug"
+[0m01:12:51.125381 [debug] [MainThread]: On debug: select 1 as id
+[0m01:12:51.125381 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:12:52.650765 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m01:12:52.651769 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m01:12:52.652768 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m01:12:52.653768 [info ] [MainThread]: [31m1 check failed:[0m
+[0m01:12:52.653768 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to connect to DB: kohzkvu-fi62827.snowflakecomputing.com:443. Incorrect username or password was specified.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m01:12:52.654761 [debug] [MainThread]: Command `dbt debug` failed at 01:12:52.654761 after 2.49 seconds
+[0m01:12:52.655872 [debug] [MainThread]: Connection 'debug' was left open.
+[0m01:12:52.655872 [debug] [MainThread]: On debug: No close available on handle
+[0m01:12:52.656763 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002147FE215D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002147E7CF190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002147E7CF250>]}
+[0m01:12:52.656763 [debug] [MainThread]: Flushing usage events
+[0m01:12:54.111860 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:13:51.759582 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002217C24C6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002217C24C090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002217C24C210>]}
+
+
+============================== 01:13:51.762600 | c650985e-e753-406a-a0f6-8a1af90b81e6 ==============================
+[0m01:13:51.762600 [info ] [MainThread]: Running with dbt=1.11.8
+[0m01:13:51.763582 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m01:13:51.773597 [info ] [MainThread]: dbt version: 1.11.8
+[0m01:13:51.774603 [info ] [MainThread]: python version: 3.11.9
+[0m01:13:51.775583 [info ] [MainThread]: python path: C:\Users\ishah\AppData\Local\Programs\Python\Python311\python.exe
+[0m01:13:51.775583 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m01:13:52.066795 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m01:13:52.066795 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m01:13:52.067794 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m01:13:52.113800 [info ] [MainThread]: Using profiles dir at C:\Users\ishah\.dbt
+[0m01:13:52.114798 [info ] [MainThread]: Using profiles.yml file at C:\Users\ishah\.dbt\profiles.yml
+[0m01:13:52.115800 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\dbt_project.yml
+[0m01:13:52.116799 [info ] [MainThread]: adapter type: snowflake
+[0m01:13:52.116799 [info ] [MainThread]: adapter version: 1.11.4
+[0m01:13:52.200392 [info ] [MainThread]: Configuration:
+[0m01:13:52.200392 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m01:13:52.201419 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m01:13:52.206380 [info ] [MainThread]: Required dependencies:
+[0m01:13:52.207380 [debug] [MainThread]: Executing "git --help"
+[0m01:13:52.245038 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m01:13:52.245038 [debug] [MainThread]: STDERR: "b''"
+[0m01:13:52.246035 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m01:13:52.246035 [info ] [MainThread]: Connection:
+[0m01:13:52.247038 [info ] [MainThread]:   account: kohzkvu-fi62827
+[0m01:13:52.247038 [info ] [MainThread]:   user: SHAHID07
+[0m01:13:52.248043 [info ] [MainThread]:   database: dbt_db
+[0m01:13:52.249046 [info ] [MainThread]:   warehouse: dbt_wh
+[0m01:13:52.249046 [info ] [MainThread]:   role: dbt_role
+[0m01:13:52.250044 [info ] [MainThread]:   schema: dbt_ecommerce
+[0m01:13:52.250044 [info ] [MainThread]:   authenticator: None
+[0m01:13:52.250044 [info ] [MainThread]:   oauth_client_id: None
+[0m01:13:52.251036 [info ] [MainThread]:   query_tag: None
+[0m01:13:52.251036 [info ] [MainThread]:   client_session_keep_alive: False
+[0m01:13:52.251036 [info ] [MainThread]:   host: None
+[0m01:13:52.252038 [info ] [MainThread]:   port: None
+[0m01:13:52.252038 [info ] [MainThread]:   proxy_host: None
+[0m01:13:52.253037 [info ] [MainThread]:   proxy_port: None
+[0m01:13:52.253037 [info ] [MainThread]:   protocol: None
+[0m01:13:52.253037 [info ] [MainThread]:   connect_retries: 1
+[0m01:13:52.254036 [info ] [MainThread]:   connect_timeout: None
+[0m01:13:52.254036 [info ] [MainThread]:   retry_on_database_errors: False
+[0m01:13:52.255038 [info ] [MainThread]:   retry_all: False
+[0m01:13:52.255038 [info ] [MainThread]:   insecure_mode: False
+[0m01:13:52.255038 [info ] [MainThread]:   reuse_connections: True
+[0m01:13:52.256037 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m01:13:52.256037 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m01:13:52.256037 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m01:13:52.578964 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m01:13:52.636575 [debug] [MainThread]: Using snowflake connection "debug"
+[0m01:13:52.636575 [debug] [MainThread]: On debug: select 1 as id
+[0m01:13:52.637574 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:13:54.500197 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.862 seconds
+[0m01:13:54.502193 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m01:13:54.503208 [info ] [MainThread]: [32mAll checks passed![0m
+[0m01:13:54.505150 [debug] [MainThread]: Command `dbt debug` succeeded at 01:13:54.505150 after 2.82 seconds
+[0m01:13:54.505150 [debug] [MainThread]: Connection 'debug' was left open.
+[0m01:13:54.506057 [debug] [MainThread]: On debug: Close
+[0m01:13:55.121603 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022175434C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002217C185150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002217EA617D0>]}
+[0m01:13:55.122605 [debug] [MainThread]: Flushing usage events
+[0m01:13:56.703787 [debug] [MainThread]: An error was encountered while trying to flush usage events
