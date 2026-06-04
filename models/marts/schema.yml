@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: "Order level fact table with revenue metrics."
+    columns:
+      - name: order_id
+        description: "Unique order identifier."
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Foreign key to dim_customers."
+        tests:
+          - not_null
+
+  - name: dim_customers
+    description: "Customer dimension with order history."
+    columns:
+      - name: customer_id
+        description: "Unique customer identifier."
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_revenue_by_nation
+    description: "Monthly revenue aggregated by nation."
+    columns:
+      - name: nation_name
+        description: "Name of the nation."
+        tests:
+          - not_null
+      - name: net_revenue
+        description: "Total net revenue after discounts and tax."
