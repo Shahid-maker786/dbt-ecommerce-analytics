@@ -4086,3 +4086,190 @@ KeyboardInterrupt
 [0m00:27:27.378208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000260BE757190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000260BE755150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000260BD711C10>]}
 [0m00:27:27.379211 [debug] [MainThread]: Flushing usage events
 [0m00:27:28.598786 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:33:45.941326 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A29A8A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A29A8650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A29A8710>]}
+
+
+============================== 19:33:45.944413 | 4e4c09b3-bcdb-4884-aed4-2da7d0014927 ==============================
+[0m19:33:45.944413 [info ] [MainThread]: Running with dbt=1.11.8
+[0m19:33:45.945374 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt ', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m19:33:46.033649 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4e4c09b3-bcdb-4884-aed4-2da7d0014927', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A3B4B9D0>]}
+[0m19:33:46.047692 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:33:46.048616 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:33:46.049860 [debug] [MainThread]: Command `cli deps` succeeded at 19:33:46.049860 after 0.18 seconds
+[0m19:33:46.049860 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A3A0BC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A3A0BC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216A28E5B50>]}
+[0m19:33:46.050915 [debug] [MainThread]: Flushing usage events
+[0m19:33:47.549299 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:37:24.416778 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236EBDB0C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236EF662150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236EF66CF10>]}
+
+
+============================== 19:37:24.419794 | 8e0ca6e1-714f-4042-bd97-45cb3f45f5cf ==============================
+[0m19:37:24.419794 [info ] [MainThread]: Running with dbt=1.11.8
+[0m19:37:24.419794 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run --select fct_orders_clone', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m19:37:24.728545 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:37:24.728545 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:37:24.729433 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:37:24.867954 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F19AAE50>]}
+[0m19:37:24.915699 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236EE669790>]}
+[0m19:37:24.916582 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m19:37:25.245675 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m19:37:25.357009 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:37:25.357009 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:37:25.357009 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:37:25.388012 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F1CBD510>]}
+[0m19:37:25.469543 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m19:37:25.472545 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m19:37:25.487549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F18236D0>]}
+[0m19:37:25.487549 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros
+[0m19:37:25.488549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F1FC1250>]}
+[0m19:37:25.489550 [info ] [MainThread]: 
+[0m19:37:25.490549 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:37:25.490549 [info ] [MainThread]: 
+[0m19:37:25.491549 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:37:25.492548 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db'
+[0m19:37:25.614341 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db"
+[0m19:37:25.614341 [debug] [ThreadPool]: On list_dbt_db: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m19:37:25.614341 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:37:27.855909 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 2.241 seconds
+[0m19:37:27.861906 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m19:37:27.873006 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m19:37:27.873906 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m19:37:27.874906 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:37:30.341325 [debug] [ThreadPool]: SQL status: SUCCESS 9 in 2.467 seconds
+[0m19:37:30.345784 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F1DEE450>]}
+[0m19:37:30.353776 [debug] [Thread-2 (]: Began running node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:37:30.354773 [info ] [Thread-2 (]: 1 of 1 START sql clone model dbt_ecommerce.fct_orders_clone .................... [RUN]
+[0m19:37:30.355770 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.dbt_ecommerce_analytics.fct_orders_clone'
+[0m19:37:30.356768 [debug] [Thread-2 (]: Began compiling node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:37:30.364781 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m19:37:30.365778 [debug] [Thread-2 (]: Began executing node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:37:30.370773 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m19:37:30.371781 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m19:37:30.371781 [debug] [Thread-2 (]: On model.dbt_ecommerce_analytics.fct_orders_clone: create or replace table dbt_db.dbt_ecommerce.fct_orders_clone
+      clone dbt_ecommerce.fct_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.fct_orders_clone"} */
+[0m19:37:30.372777 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m19:37:32.844886 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c4d8ef-0105-c1ea-000d-bb5a0015404a
+[0m19:37:32.845891 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 002120 (0A000): SQL compilation error: Transient object cannot be cloned to a permanent object.
+[0m19:37:32.850893 [debug] [Thread-2 (]: Database Error in model fct_orders_clone (models\marts\fct_orders_clone.sql)
+  002120 (0A000): SQL compilation error: Transient object cannot be cloned to a permanent object.
+  compiled code at target\run\dbt_ecommerce_analytics\models\marts\fct_orders_clone.sql
+[0m19:37:32.853887 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8e0ca6e1-714f-4042-bd97-45cb3f45f5cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F1F5D3D0>]}
+[0m19:37:32.854895 [error] [Thread-2 (]: 1 of 1 ERROR creating sql clone model dbt_ecommerce.fct_orders_clone ........... [[31mERROR[0m in 2.50s]
+[0m19:37:32.855890 [debug] [Thread-2 (]: Finished running node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:37:32.856831 [debug] [Thread-8 (]: Marking all children of 'model.dbt_ecommerce_analytics.fct_orders_clone' to be skipped because of status 'error'.  Reason: Database Error in model fct_orders_clone (models\marts\fct_orders_clone.sql)
+  002120 (0A000): SQL compilation error: Transient object cannot be cloned to a permanent object.
+  compiled code at target\run\dbt_ecommerce_analytics\models\marts\fct_orders_clone.sql.
+[0m19:37:32.859883 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:37:32.860963 [debug] [MainThread]: Connection 'list_dbt_db' was left open.
+[0m19:37:32.862028 [debug] [MainThread]: On list_dbt_db: Close
+[0m19:37:33.728059 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m19:37:33.729060 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m19:37:34.623208 [debug] [MainThread]: Connection 'model.dbt_ecommerce_analytics.fct_orders_clone' was left open.
+[0m19:37:34.624207 [debug] [MainThread]: On model.dbt_ecommerce_analytics.fct_orders_clone: Close
+[0m19:37:35.268006 [info ] [MainThread]: 
+[0m19:37:35.268932 [info ] [MainThread]: Finished running 1 clone model in 0 hours 0 minutes and 9.78 seconds (9.78s).
+[0m19:37:35.269934 [debug] [MainThread]: Command end result
+[0m19:37:35.375580 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m19:37:35.377681 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m19:37:35.382743 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m19:37:35.383690 [info ] [MainThread]: 
+[0m19:37:35.383690 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m19:37:35.385037 [info ] [MainThread]: 
+[0m19:37:35.386370 [error] [MainThread]: [31mFailure in model fct_orders_clone (models\marts\fct_orders_clone.sql)[0m
+[0m19:37:35.387445 [error] [MainThread]:   Database Error in model fct_orders_clone (models\marts\fct_orders_clone.sql)
+  002120 (0A000): SQL compilation error: Transient object cannot be cloned to a permanent object.
+  compiled code at target\run\dbt_ecommerce_analytics\models\marts\fct_orders_clone.sql
+[0m19:37:35.387445 [info ] [MainThread]: 
+[0m19:37:35.388395 [info ] [MainThread]:   compiled code at target\compiled\dbt_ecommerce_analytics\models\marts\fct_orders_clone.sql
+[0m19:37:35.388395 [info ] [MainThread]: 
+[0m19:37:35.389782 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m19:37:35.391056 [debug] [MainThread]: Command `dbt run` failed at 19:37:35.391056 after 11.05 seconds
+[0m19:37:35.391056 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F1873890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236EDC42A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F1869190>]}
+[0m19:37:35.392540 [debug] [MainThread]: Flushing usage events
+[0m19:37:36.916499 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:38:28.182904 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CD0F750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CD0C590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CD0CE90>]}
+
+
+============================== 19:38:28.185917 | 75099f54-e4c0-4015-8d2c-93de33cb69ce ==============================
+[0m19:38:28.185917 [info ] [MainThread]: Running with dbt=1.11.8
+[0m19:38:28.186889 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'invocation_command': 'dbt run --select fct_orders_clone', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m19:38:28.469471 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:38:28.469471 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:38:28.469471 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:38:28.606906 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CD0C390>]}
+[0m19:38:28.651694 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0DD87B50>]}
+[0m19:38:28.652693 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m19:38:28.948611 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m19:38:29.048913 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:38:29.048913 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:38:29.049917 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:38:29.082915 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0F35CBD0>]}
+[0m19:38:29.151649 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m19:38:29.154594 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m19:38:29.163734 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0F5FA790>]}
+[0m19:38:29.164650 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros
+[0m19:38:29.164650 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0DE2C390>]}
+[0m19:38:29.166682 [info ] [MainThread]: 
+[0m19:38:29.166682 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:38:29.167635 [info ] [MainThread]: 
+[0m19:38:29.167635 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:38:29.168631 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db'
+[0m19:38:29.238207 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db"
+[0m19:38:29.239198 [debug] [ThreadPool]: On list_dbt_db: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m19:38:29.239198 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:38:31.211305 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 1.972 seconds
+[0m19:38:31.218298 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m19:38:31.231377 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m19:38:31.231377 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m19:38:31.232388 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:38:33.630333 [debug] [ThreadPool]: SQL status: SUCCESS 9 in 2.398 seconds
+[0m19:38:33.640691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0F49BF10>]}
+[0m19:38:33.646804 [debug] [Thread-2 (]: Began running node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:38:33.646804 [info ] [Thread-2 (]: 1 of 1 START sql clone model dbt_ecommerce.fct_orders_clone .................... [RUN]
+[0m19:38:33.648824 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.dbt_ecommerce_analytics.fct_orders_clone'
+[0m19:38:33.648824 [debug] [Thread-2 (]: Began compiling node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:38:33.655795 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m19:38:33.656816 [debug] [Thread-2 (]: Began executing node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:38:33.661812 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m19:38:33.662822 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m19:38:33.662822 [debug] [Thread-2 (]: On model.dbt_ecommerce_analytics.fct_orders_clone: create or replace transient table dbt_db.dbt_ecommerce.fct_orders_clone
+      clone dbt_ecommerce.fct_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.fct_orders_clone"} */
+[0m19:38:33.663812 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m19:38:36.325363 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 2.661 seconds
+[0m19:38:36.337452 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '75099f54-e4c0-4015-8d2c-93de33cb69ce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CD0C390>]}
+[0m19:38:36.339445 [info ] [Thread-2 (]: 1 of 1 OK created sql clone model dbt_ecommerce.fct_orders_clone ............... [[32mSUCCESS 1[0m in 2.69s]
+[0m19:38:36.343552 [debug] [Thread-2 (]: Finished running node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m19:38:36.347478 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:38:36.347478 [debug] [MainThread]: Connection 'list_dbt_db' was left open.
+[0m19:38:36.348561 [debug] [MainThread]: On list_dbt_db: Close
+[0m19:38:36.940179 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m19:38:36.942201 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m19:38:37.626258 [debug] [MainThread]: Connection 'model.dbt_ecommerce_analytics.fct_orders_clone' was left open.
+[0m19:38:37.628338 [debug] [MainThread]: On model.dbt_ecommerce_analytics.fct_orders_clone: Close
+[0m19:38:38.327959 [info ] [MainThread]: 
+[0m19:38:38.329900 [info ] [MainThread]: Finished running 1 clone model in 0 hours 0 minutes and 9.16 seconds (9.16s).
+[0m19:38:38.332944 [debug] [MainThread]: Command end result
+[0m19:38:38.452349 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m19:38:38.455868 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m19:38:38.460972 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m19:38:38.460972 [info ] [MainThread]: 
+[0m19:38:38.461883 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:38:38.462925 [info ] [MainThread]: 
+[0m19:38:38.464883 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m19:38:38.467881 [debug] [MainThread]: Command `dbt run` succeeded at 19:38:38.467881 after 10.36 seconds
+[0m19:38:38.469882 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CC45250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0DDCFDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0DD08050>]}
+[0m19:38:38.470886 [debug] [MainThread]: Flushing usage events
+[0m19:38:44.905072 [debug] [MainThread]: An error was encountered while trying to flush usage events
