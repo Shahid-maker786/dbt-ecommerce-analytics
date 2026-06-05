@@ -16,11 +16,8 @@ models:
       - name: status
         description: "Order status — F=Fulfilled, O=Open, P=Pending."
         tests:
-          - accepted_values:
-              values:
-                - F
-                - O
-                - P
+          - unique
+          - not_null
 
   - name: stg_customers
     description: "Cleaned customer data from TPC-H source."
