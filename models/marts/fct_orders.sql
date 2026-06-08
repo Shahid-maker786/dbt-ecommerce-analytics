@@ -1,4 +1,6 @@
-{{ config(materialized='table') }}
+{{ config(materialized='table',
+    cluster_by=['order_date', 'status']
+) }}
 
 
 select
