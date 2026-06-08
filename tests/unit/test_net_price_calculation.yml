@@ -1,0 +1,36 @@
+unit_tests:
+  - name: test_net_price_calculation
+    description: "Test that net_price is calculated correctly"
+    model: int_order_items
+    given:
+      - input: ref('stg_orders')
+        rows:
+          - order_id: 1
+            customer_id: 1
+            status: F
+            order_date: 2024-01-01
+            priority: 1-URGENT
+      - input: ref('stg_line_items')
+        rows:
+          - order_id: 1
+            part_id: 1
+            supplier_id: 1
+            line_number: 1
+            quantity: 10
+            extended_price: 1000.00
+            discount: 0.10
+            tax: 0.05
+            return_flag: N
+            line_status: F
+            ship_date: 2024-01-05
+      - input: ref('int_customers')
+        rows:
+          - customer_id: 1
+            customer_name: Shahid
+            account_balance: 5000
+            nation_name: INDIA
+            region_id: 2
+    expect:
+      rows:
+        - order_id: 1
+          net_price: 945.00

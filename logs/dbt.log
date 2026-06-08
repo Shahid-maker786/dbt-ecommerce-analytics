@@ -5476,3 +5476,1320 @@ group by 1, 2, 3, 4, 5
 [0m20:51:01.094993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018E985A4D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018E9F3E8250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018E98803BD0>]}
 [0m20:51:01.094993 [debug] [MainThread]: Flushing usage events
 [0m20:51:02.401946 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:01:05.987311 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018058D1CA90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018057CA3BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018057CAEDD0>]}
+
+
+============================== 21:01:05.990446 | 6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7 ==============================
+[0m21:01:05.990446 [info ] [MainThread]: Running with dbt=1.11.8
+[0m21:01:05.991373 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt test --select test_net_price_calculation', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m21:01:06.257663 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:01:06.258763 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:01:06.258763 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:01:06.400917 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018059FD92D0>]}
+[0m21:01:06.447209 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018056C99950>]}
+[0m21:01:06.448327 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m21:01:06.668871 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m21:01:06.765544 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m21:01:06.765544 [debug] [MainThread]: Partial parsing: added file: dbt_ecommerce_analytics://tests\unit\test_net_price_calculation.yml
+[0m21:01:06.859692 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001805A45F450>]}
+[0m21:01:06.935408 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:01:06.937507 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:01:06.952504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001805A78F210>]}
+[0m21:01:06.953581 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros, 1 unit test
+[0m21:01:06.953581 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001805A26D6D0>]}
+[0m21:01:06.955692 [info ] [MainThread]: 
+[0m21:01:06.955692 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:01:06.956595 [info ] [MainThread]: 
+[0m21:01:06.956595 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:01:06.960612 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m21:01:07.074376 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m21:01:07.074376 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m21:01:07.075365 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:01:09.533834 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 2.458 seconds
+[0m21:01:09.540836 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6fe926e8-41c4-4811-a8b3-4f0e9c5eedb7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001805A26F550>]}
+[0m21:01:09.545980 [debug] [Thread-2 (]: Began running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:01:09.547028 [info ] [Thread-2 (]: 1 of 1 START unit_test int_order_items::test_net_price_calculation ............. [RUN]
+[0m21:01:09.547980 [debug] [Thread-2 (]: Acquiring new snowflake connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation'
+[0m21:01:09.547980 [debug] [Thread-2 (]: Began compiling node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:01:09.548979 [debug] [Thread-2 (]: Began executing node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:01:09.579978 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:09.581069 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:01:09.581069 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:01:12.066446 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 2.485 seconds
+[0m21:01:12.086803 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:12.091786 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:12.091786 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_line_items
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:01:12.910444 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.818 seconds
+[0m21:01:12.921432 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:12.926432 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:12.926432 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.int_customers
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:01:13.250121 [debug] [Thread-2 (]: SQL status: SUCCESS 5 in 0.323 seconds
+[0m21:01:13.256516 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:13.272033 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:13.296457 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:13.297458 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: create or replace temporary table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+as (
+    select * from (
+        with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */;
+[0m21:01:15.046939 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.749 seconds
+[0m21:01:15.054094 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:15.056080 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:01:15.372553 [debug] [Thread-2 (]: SQL status: SUCCESS 16 in 0.315 seconds
+[0m21:01:15.387533 [debug] [Thread-2 (]: Writing runtime sql for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:15.389914 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:15.391024 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: -- Build actual result given inputs
+with dbt_internal_unit_test_actual as (
+  select
+    "ORDER_ID","NET_PRICE", 'actual' as "actual_or_expected"
+  from (
+    with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+  ) _dbt_internal_unit_test_actual
+),
+-- Build expected result
+dbt_internal_unit_test_expected as (
+  select
+    "ORDER_ID", "NET_PRICE", 'expected' as "actual_or_expected"
+  from (
+    select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('945.0' as NUMBER(38,2))
+     as "NET_PRICE"
+  ) _dbt_internal_unit_test_expected
+)
+-- Union actual and expected results
+select * from dbt_internal_unit_test_actual
+union all
+select * from dbt_internal_unit_test_expected
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:01:15.907468 [debug] [Thread-2 (]: SQL status: SUCCESS 2 in 0.516 seconds
+[0m21:01:15.929278 [debug] [Thread-2 (]: Applying DROP to: dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+[0m21:01:15.937274 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:01:15.937274 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: drop table if exists dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:01:16.772385 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.834 seconds
+[0m21:01:16.783494 [info ] [Thread-2 (]: 1 of 1 PASS int_order_items::test_net_price_calculation ........................ [[32mPASS[0m in 7.24s]
+[0m21:01:16.784398 [debug] [Thread-2 (]: Finished running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:01:16.785397 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:01:16.785397 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m21:01:16.786397 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m21:01:17.682498 [debug] [MainThread]: Connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation' was left open.
+[0m21:01:17.683502 [debug] [MainThread]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: Close
+[0m21:01:18.236885 [info ] [MainThread]: 
+[0m21:01:18.237893 [info ] [MainThread]: Finished running 1 unit test in 0 hours 0 minutes and 11.28 seconds (11.28s).
+[0m21:01:18.239888 [debug] [MainThread]: Command end result
+[0m21:01:18.270329 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:01:18.273213 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:01:18.278214 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m21:01:18.278214 [info ] [MainThread]: 
+[0m21:01:18.280257 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:01:18.280257 [info ] [MainThread]: 
+[0m21:01:18.281258 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m21:01:18.282310 [debug] [MainThread]: Command `dbt test` succeeded at 21:01:18.281258 after 12.38 seconds
+[0m21:01:18.282310 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018050F54CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180511FCE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018056DD5DD0>]}
+[0m21:01:18.282310 [debug] [MainThread]: Flushing usage events
+[0m21:01:19.696893 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:02:15.315726 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487820EE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487820EF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000248750ED950>]}
+
+
+============================== 21:02:15.318746 | c936585e-1d8b-487d-8a4c-7301ef1aacb8 ==============================
+[0m21:02:15.318746 [info ] [MainThread]: Running with dbt=1.11.8
+[0m21:02:15.319745 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt test --select test_net_price_calculation', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m21:02:15.567846 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:02:15.567846 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:02:15.567846 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:02:15.695876 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c936585e-1d8b-487d-8a4c-7301ef1aacb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000248779DE350>]}
+[0m21:02:15.737891 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c936585e-1d8b-487d-8a4c-7301ef1aacb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000248771F9650>]}
+[0m21:02:15.738892 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m21:02:15.967410 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m21:02:16.073853 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:02:16.073853 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m21:02:16.074852 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:02:16.108410 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c936585e-1d8b-487d-8a4c-7301ef1aacb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487A832910>]}
+[0m21:02:16.186437 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:02:16.187956 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:02:16.202926 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c936585e-1d8b-487d-8a4c-7301ef1aacb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487AC16410>]}
+[0m21:02:16.202926 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros, 1 unit test
+[0m21:02:16.203986 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c936585e-1d8b-487d-8a4c-7301ef1aacb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487A4C8F50>]}
+[0m21:02:16.204927 [info ] [MainThread]: 
+[0m21:02:16.205925 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:02:16.205925 [info ] [MainThread]: 
+[0m21:02:16.206925 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:02:16.209925 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m21:02:16.263926 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m21:02:16.263926 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m21:02:16.264925 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:02:18.185990 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 1.922 seconds
+[0m21:02:18.194553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c936585e-1d8b-487d-8a4c-7301ef1aacb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487A4C8F50>]}
+[0m21:02:18.198688 [debug] [Thread-2 (]: Began running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:18.199661 [info ] [Thread-2 (]: 1 of 1 START unit_test int_order_items::test_net_price_calculation ............. [RUN]
+[0m21:02:18.200635 [debug] [Thread-2 (]: Acquiring new snowflake connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation'
+[0m21:02:18.201653 [debug] [Thread-2 (]: Began compiling node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:18.201653 [debug] [Thread-2 (]: Began executing node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:18.294588 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:18.295588 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:18.295588 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:02:20.323374 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 2.027 seconds
+[0m21:02:20.342309 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:20.347258 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:20.347258 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_line_items
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:20.702184 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.354 seconds
+[0m21:02:20.711177 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:20.715689 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:20.715689 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.int_customers
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:21.215978 [debug] [Thread-2 (]: SQL status: SUCCESS 5 in 0.499 seconds
+[0m21:02:21.221998 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:21.227983 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:21.253978 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:21.253978 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: create or replace temporary table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+as (
+    select * from (
+        with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */;
+[0m21:02:23.923372 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 2.669 seconds
+[0m21:02:23.931088 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:23.932086 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:24.940755 [debug] [Thread-2 (]: SQL status: SUCCESS 16 in 1.008 seconds
+[0m21:02:24.957955 [debug] [Thread-2 (]: Writing runtime sql for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:24.961059 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:24.962059 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: -- Build actual result given inputs
+with dbt_internal_unit_test_actual as (
+  select
+    "ORDER_ID","NET_PRICE", 'actual' as "actual_or_expected"
+  from (
+    with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+  ) _dbt_internal_unit_test_actual
+),
+-- Build expected result
+dbt_internal_unit_test_expected as (
+  select
+    "ORDER_ID", "NET_PRICE", 'expected' as "actual_or_expected"
+  from (
+    select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('945.0' as NUMBER(38,2))
+     as "NET_PRICE"
+  ) _dbt_internal_unit_test_expected
+)
+-- Union actual and expected results
+select * from dbt_internal_unit_test_actual
+union all
+select * from dbt_internal_unit_test_expected
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:25.482833 [debug] [Thread-2 (]: SQL status: SUCCESS 2 in 0.520 seconds
+[0m21:02:25.495722 [debug] [Thread-2 (]: Applying DROP to: dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+[0m21:02:25.506719 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:25.506719 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: drop table if exists dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:26.770668 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.263 seconds
+[0m21:02:26.782773 [info ] [Thread-2 (]: 1 of 1 PASS int_order_items::test_net_price_calculation ........................ [[32mPASS[0m in 8.58s]
+[0m21:02:26.784660 [debug] [Thread-2 (]: Finished running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:26.785656 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:02:26.786753 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m21:02:26.786753 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m21:02:27.347234 [debug] [MainThread]: Connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation' was left open.
+[0m21:02:27.349216 [debug] [MainThread]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: Close
+[0m21:02:27.921714 [info ] [MainThread]: 
+[0m21:02:27.921714 [info ] [MainThread]: Finished running 1 unit test in 0 hours 0 minutes and 11.71 seconds (11.71s).
+[0m21:02:27.922714 [debug] [MainThread]: Command end result
+[0m21:02:27.949230 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:02:27.952231 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:02:27.957231 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m21:02:27.958232 [info ] [MainThread]: 
+[0m21:02:27.960231 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:02:27.961232 [info ] [MainThread]: 
+[0m21:02:27.962234 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m21:02:27.963232 [debug] [MainThread]: Command `dbt test` succeeded at 21:02:27.963232 after 12.73 seconds
+[0m21:02:27.963232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000248713D4CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002487167CE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024877FB9C90>]}
+[0m21:02:27.964233 [debug] [MainThread]: Flushing usage events
+[0m21:02:29.363570 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:02:35.062340 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D64591B2D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D645913BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D645911350>]}
+
+
+============================== 21:02:35.065347 | 5735c593-a622-4f22-a2a3-f58ae1204105 ==============================
+[0m21:02:35.065347 [info ] [MainThread]: Running with dbt=1.11.8
+[0m21:02:35.065347 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt test --select test_net_price_calculation', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m21:02:35.304932 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:02:35.305929 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:02:35.305929 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:02:35.434232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5735c593-a622-4f22-a2a3-f58ae1204105', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D646975C50>]}
+[0m21:02:35.478230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5735c593-a622-4f22-a2a3-f58ae1204105', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D644909810>]}
+[0m21:02:35.478230 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m21:02:35.688303 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m21:02:35.794637 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m21:02:35.795638 [debug] [MainThread]: Partial parsing: updated file: dbt_ecommerce_analytics://tests\unit\test_net_price_calculation.yml
+[0m21:02:35.890307 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5735c593-a622-4f22-a2a3-f58ae1204105', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D647D004D0>]}
+[0m21:02:35.963415 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:02:35.965415 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:02:35.981047 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5735c593-a622-4f22-a2a3-f58ae1204105', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D64833FE50>]}
+[0m21:02:35.981978 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros, 1 unit test
+[0m21:02:35.982926 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5735c593-a622-4f22-a2a3-f58ae1204105', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D64822D450>]}
+[0m21:02:35.983928 [info ] [MainThread]: 
+[0m21:02:35.984975 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:02:35.984975 [info ] [MainThread]: 
+[0m21:02:35.985894 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:02:35.990010 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m21:02:36.099590 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m21:02:36.099590 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m21:02:36.100583 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:02:37.920131 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 1.820 seconds
+[0m21:02:37.928126 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5735c593-a622-4f22-a2a3-f58ae1204105', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D64833C310>]}
+[0m21:02:37.931125 [debug] [Thread-2 (]: Began running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:37.932181 [info ] [Thread-2 (]: 1 of 1 START unit_test int_order_items::test_net_price_calculation ............. [RUN]
+[0m21:02:37.933124 [debug] [Thread-2 (]: Acquiring new snowflake connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation'
+[0m21:02:37.933124 [debug] [Thread-2 (]: Began compiling node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:37.933124 [debug] [Thread-2 (]: Began executing node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:37.967123 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:37.968127 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:37.968127 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:02:39.629565 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 1.661 seconds
+[0m21:02:39.649078 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:39.654069 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:39.654069 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_line_items
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:39.965634 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.310 seconds
+[0m21:02:39.973626 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:39.978632 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:39.978632 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.int_customers
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:40.913617 [debug] [Thread-2 (]: SQL status: SUCCESS 5 in 0.935 seconds
+[0m21:02:40.919627 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:40.926502 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:40.949504 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:40.950503 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: create or replace temporary table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+as (
+    select * from (
+        with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */;
+[0m21:02:41.921785 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.971 seconds
+[0m21:02:41.928240 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:41.929240 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:42.323651 [debug] [Thread-2 (]: SQL status: SUCCESS 16 in 0.393 seconds
+[0m21:02:42.338423 [debug] [Thread-2 (]: Writing runtime sql for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:42.341312 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:42.341312 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: -- Build actual result given inputs
+with dbt_internal_unit_test_actual as (
+  select
+    "ORDER_ID","NET_PRICE", 'actual' as "actual_or_expected"
+  from (
+    with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+  ) _dbt_internal_unit_test_actual
+),
+-- Build expected result
+dbt_internal_unit_test_expected as (
+  select
+    "ORDER_ID", "NET_PRICE", 'expected' as "actual_or_expected"
+  from (
+    select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('999.0' as NUMBER(38,2))
+     as "NET_PRICE"
+  ) _dbt_internal_unit_test_expected
+)
+-- Union actual and expected results
+select * from dbt_internal_unit_test_actual
+union all
+select * from dbt_internal_unit_test_expected
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:42.758026 [debug] [Thread-2 (]: SQL status: SUCCESS 2 in 0.416 seconds
+[0m21:02:42.769129 [debug] [Thread-2 (]: Applying DROP to: dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+[0m21:02:42.777022 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:02:42.777022 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: drop table if exists dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:02:43.178252 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.401 seconds
+[0m21:02:43.192189 [error] [Thread-2 (]: 1 of 1 FAIL 1 int_order_items::test_net_price_calculation ...................... [[31mFAIL 1[0m in 5.26s]
+[0m21:02:43.199368 [debug] [Thread-2 (]: Finished running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:02:43.204442 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:02:43.206391 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m21:02:43.208391 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m21:02:43.772477 [debug] [MainThread]: Connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation' was left open.
+[0m21:02:43.773379 [debug] [MainThread]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: Close
+[0m21:02:44.336123 [info ] [MainThread]: 
+[0m21:02:44.338035 [info ] [MainThread]: Finished running 1 unit test in 0 hours 0 minutes and 8.35 seconds (8.35s).
+[0m21:02:44.340122 [debug] [MainThread]: Command end result
+[0m21:02:44.375892 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:02:44.378899 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:02:44.384899 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m21:02:44.384899 [info ] [MainThread]: 
+[0m21:02:44.385899 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m21:02:44.386900 [info ] [MainThread]: 
+[0m21:02:44.386900 [error] [MainThread]: [31mFailure in unit_test test_net_price_calculation (tests\unit\test_net_price_calculation.yml)[0m
+[0m21:02:44.387899 [error] [MainThread]:   
+
+[32mactual[0m differs from [31mexpected[0m:
+
+[0;1m@@[0m[33m,[0m[0;1morder_id[0m[33m,[0m[0;1mnet_price[0m
+[31;1m[34;1m→[32;1m[0m [33m,[0m1       [33m,[0m[31;1m999.00[34;1m→[32;1m945.00[0m
+
+
+[0m21:02:44.387899 [info ] [MainThread]: 
+[0m21:02:44.388899 [info ] [MainThread]:   compiled code at target\compiled\dbt_ecommerce_analytics\tests\unit\test_net_price_calculation.yml\tests\unit\test_net_price_calculation.sql
+[0m21:02:44.388899 [info ] [MainThread]: 
+[0m21:02:44.389899 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m21:02:44.390900 [debug] [MainThread]: Command `dbt test` failed at 21:02:44.390900 after 9.40 seconds
+[0m21:02:44.390900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D645855250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D6469B7850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D644A499D0>]}
+[0m21:02:44.391900 [debug] [MainThread]: Flushing usage events
+[0m21:02:45.637233 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:04:14.587689 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180895DAF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808A64C510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808A64C110>]}
+
+
+============================== 21:04:14.590703 | 364c8f32-16ac-484a-bdb3-9f8a0887e987 ==============================
+[0m21:04:14.590703 [info ] [MainThread]: Running with dbt=1.11.8
+[0m21:04:14.590703 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'invocation_command': 'dbt test --select test_net_price_calculation', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m21:04:14.842931 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:04:14.843933 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:04:14.843933 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:04:14.969606 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '364c8f32-16ac-484a-bdb3-9f8a0887e987', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808B904750>]}
+[0m21:04:15.011337 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '364c8f32-16ac-484a-bdb3-9f8a0887e987', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180885D9910>]}
+[0m21:04:15.012337 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m21:04:15.221411 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m21:04:15.331246 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m21:04:15.332252 [debug] [MainThread]: Partial parsing: updated file: dbt_ecommerce_analytics://tests\unit\test_net_price_calculation.yml
+[0m21:04:15.431741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '364c8f32-16ac-484a-bdb3-9f8a0887e987', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018088DD9110>]}
+[0m21:04:15.502353 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:04:15.505369 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:04:15.520356 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '364c8f32-16ac-484a-bdb3-9f8a0887e987', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808BFFD8D0>]}
+[0m21:04:15.520356 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros, 1 unit test
+[0m21:04:15.521355 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '364c8f32-16ac-484a-bdb3-9f8a0887e987', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808B955C50>]}
+[0m21:04:15.522356 [info ] [MainThread]: 
+[0m21:04:15.523355 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:04:15.523355 [info ] [MainThread]: 
+[0m21:04:15.523355 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:04:15.528356 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m21:04:15.637911 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m21:04:15.638911 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m21:04:15.639911 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:04:18.110433 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 2.470 seconds
+[0m21:04:18.117429 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '364c8f32-16ac-484a-bdb3-9f8a0887e987', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808B955C50>]}
+[0m21:04:18.121308 [debug] [Thread-2 (]: Began running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:04:18.122307 [info ] [Thread-2 (]: 1 of 1 START unit_test int_order_items::test_net_price_calculation ............. [RUN]
+[0m21:04:18.122307 [debug] [Thread-2 (]: Acquiring new snowflake connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation'
+[0m21:04:18.123355 [debug] [Thread-2 (]: Began compiling node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:04:18.123355 [debug] [Thread-2 (]: Began executing node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:04:18.152306 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:18.154310 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:04:18.154310 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:04:20.111779 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 1.957 seconds
+[0m21:04:20.128780 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.132668 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.133668 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.stg_line_items
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:04:20.508965 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.375 seconds
+[0m21:04:20.517941 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.525447 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.526443 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.int_customers
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:04:20.846341 [debug] [Thread-2 (]: SQL status: SUCCESS 5 in 0.319 seconds
+[0m21:04:20.852336 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.858339 [debug] [Thread-2 (]: Writing injected SQL for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.880444 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:20.881341 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: create or replace temporary table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+as (
+    select * from (
+        with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+    ) as __dbt_sbq
+    where false
+    limit 0
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */;
+[0m21:04:22.289894 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.408 seconds
+[0m21:04:22.295562 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:22.296565 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: describe table dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:04:22.641484 [debug] [Thread-2 (]: SQL status: SUCCESS 16 in 0.344 seconds
+[0m21:04:22.654475 [debug] [Thread-2 (]: Writing runtime sql for node "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:22.657466 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:22.658484 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: -- Build actual result given inputs
+with dbt_internal_unit_test_actual as (
+  select
+    "ORDER_ID","NET_PRICE", 'actual' as "actual_or_expected"
+  from (
+    with __dbt__cte__stg_orders as (
+
+-- Fixture for stg_orders
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('F' as character varying)
+     as "STATUS", try_cast(null as NUMBER(12,2)) as "TOTAL_PRICE", 
+    
+        try_cast('2024-01-01' as DATE)
+     as "ORDER_DATE", 
+    
+        try_cast('1-URGENT' as character varying)
+     as "PRIORITY"
+),  __dbt__cte__stg_line_items as (
+
+-- Fixture for stg_line_items
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "PART_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "SUPPLIER_ID", 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "LINE_NUMBER", 
+    
+        try_cast('10' as NUMBER(12,2))
+     as "QUANTITY", 
+    
+        try_cast('1000.0' as NUMBER(12,2))
+     as "EXTENDED_PRICE", 
+    
+        try_cast('0.1' as NUMBER(12,2))
+     as "DISCOUNT", 
+    
+        try_cast('0.05' as NUMBER(12,2))
+     as "TAX", 
+    
+        try_cast('N' as character varying)
+     as "RETURN_FLAG", 
+    
+        try_cast('F' as character varying)
+     as "LINE_STATUS", 
+    
+        try_cast('2024-01-05' as DATE)
+     as "SHIP_DATE"
+),  __dbt__cte__int_customers as (
+
+-- Fixture for int_customers
+select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "CUSTOMER_ID", 
+    
+        try_cast('Shahid' as character varying)
+     as "CUSTOMER_NAME", 
+    
+        try_cast('5000' as NUMBER(12,2))
+     as "ACCOUNT_BALANCE", 
+    
+        try_cast('INDIA' as character varying)
+     as "NATION_NAME", 
+    
+        try_cast('2' as NUMBER(38,0))
+     as "REGION_ID"
+) select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from __dbt__cte__stg_orders o
+left join __dbt__cte__stg_line_items l
+    on o.order_id = l.order_id
+left join __dbt__cte__int_customers c
+    on o.customer_id = c.customer_id
+  ) _dbt_internal_unit_test_actual
+),
+-- Build expected result
+dbt_internal_unit_test_expected as (
+  select
+    "ORDER_ID", "NET_PRICE", 'expected' as "actual_or_expected"
+  from (
+    select 
+    
+        try_cast('1' as NUMBER(38,0))
+     as "ORDER_ID", 
+    
+        try_cast('945.0' as NUMBER(38,2))
+     as "NET_PRICE"
+  ) _dbt_internal_unit_test_expected
+)
+-- Union actual and expected results
+select * from dbt_internal_unit_test_actual
+union all
+select * from dbt_internal_unit_test_expected
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:04:23.016992 [debug] [Thread-2 (]: SQL status: SUCCESS 2 in 0.358 seconds
+[0m21:04:23.029961 [debug] [Thread-2 (]: Applying DROP to: dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp
+[0m21:04:23.038856 [debug] [Thread-2 (]: Using snowflake connection "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"
+[0m21:04:23.039859 [debug] [Thread-2 (]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: drop table if exists dbt_db.dbt_ecommerce.test_net_price_calculation__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation"} */
+[0m21:04:23.910092 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.870 seconds
+[0m21:04:23.922085 [info ] [Thread-2 (]: 1 of 1 PASS int_order_items::test_net_price_calculation ........................ [[32mPASS[0m in 5.80s]
+[0m21:04:23.924089 [debug] [Thread-2 (]: Finished running node unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation
+[0m21:04:23.925084 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:04:23.926197 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m21:04:23.927088 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m21:04:24.789700 [debug] [MainThread]: Connection 'unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation' was left open.
+[0m21:04:24.790697 [debug] [MainThread]: On unit_test.dbt_ecommerce_analytics.int_order_items.test_net_price_calculation: Close
+[0m21:04:25.492673 [info ] [MainThread]: 
+[0m21:04:25.493585 [info ] [MainThread]: Finished running 1 unit test in 0 hours 0 minutes and 9.97 seconds (9.97s).
+[0m21:04:25.493585 [debug] [MainThread]: Command end result
+[0m21:04:25.523015 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m21:04:25.526116 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m21:04:25.531015 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m21:04:25.531015 [info ] [MainThread]: 
+[0m21:04:25.532015 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:04:25.533015 [info ] [MainThread]: 
+[0m21:04:25.534061 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m21:04:25.534061 [debug] [MainThread]: Command `dbt test` succeeded at 21:04:25.534061 after 11.02 seconds
+[0m21:04:25.535125 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018089515250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001808928B8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018082ABCE90>]}
+[0m21:04:25.535125 [debug] [MainThread]: Flushing usage events
+[0m21:04:26.957356 [debug] [MainThread]: An error was encountered while trying to flush usage events
