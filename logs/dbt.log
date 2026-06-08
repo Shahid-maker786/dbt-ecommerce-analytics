@@ -4273,3 +4273,1098 @@ KeyboardInterrupt
 [0m19:38:38.469882 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0CC45250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0DDCFDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EC0DD08050>]}
 [0m19:38:38.470886 [debug] [MainThread]: Flushing usage events
 [0m19:38:44.905072 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:13:55.828700 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FCED99D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FCED81D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FCED8E90>]}
+
+
+============================== 17:13:55.831700 | 2e538350-1ab3-4821-9eb9-a0489fa7cf60 ==============================
+[0m17:13:55.831700 [info ] [MainThread]: Running with dbt=1.11.8
+[0m17:13:55.832700 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt ', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m17:13:55.945638 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2e538350-1ab3-4821-9eb9-a0489fa7cf60', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FCED1D90>]}
+[0m17:13:55.963133 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m17:13:55.964132 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m17:13:55.966133 [debug] [MainThread]: Command `cli deps` succeeded at 17:13:55.966133 after 0.21 seconds
+[0m17:13:55.966133 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FDF3BE50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FCEDAE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000283FDED8990>]}
+[0m17:13:55.967133 [debug] [MainThread]: Flushing usage events
+[0m17:13:57.419207 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:21:46.177331 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD5B18C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD5B18290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD5B18810>]}
+
+
+============================== 17:21:46.180846 | 26690e4b-66b5-482d-88dd-4da2d59d8b7b ==============================
+[0m17:21:46.180846 [info ] [MainThread]: Running with dbt=1.11.8
+[0m17:21:46.181857 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt ', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m17:21:46.305682 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '26690e4b-66b5-482d-88dd-4da2d59d8b7b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD6CB3050>]}
+[0m17:21:46.330198 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m17:21:46.331773 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m17:21:46.333779 [debug] [MainThread]: Command `cli deps` succeeded at 17:21:46.333779 after 0.25 seconds
+[0m17:21:46.334778 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD6B4D150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD5B1B190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DD6B7BFD0>]}
+[0m17:21:46.334778 [debug] [MainThread]: Flushing usage events
+[0m17:21:47.785558 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:47:12.453621 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207977E8610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207977E8990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207977EB790>]}
+
+
+============================== 19:47:12.456369 | ce4867e3-ffb4-440c-be1f-c3b4b886f71e ==============================
+[0m19:47:12.456369 [info ] [MainThread]: Running with dbt=1.11.8
+[0m19:47:12.456369 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'invocation_command': 'dbt ', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m19:47:12.547055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ce4867e3-ffb4-440c-be1f-c3b4b886f71e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020793F2E2D0>]}
+[0m19:47:12.559159 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:47:12.561079 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:47:12.561079 [debug] [MainThread]: Command `cli deps` succeeded at 19:47:12.561079 after 0.19 seconds
+[0m19:47:12.562088 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207977EB0D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020794058790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207974A5A10>]}
+[0m19:47:12.562088 [debug] [MainThread]: Flushing usage events
+[0m19:47:14.163591 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:49:23.618428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D46F5DF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D47FCD310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D47FCD2D0>]}
+
+
+============================== 19:49:23.621428 | a7aca325-8251-4a5a-b630-28e85bfa36ad ==============================
+[0m19:49:23.621428 [info ] [MainThread]: Running with dbt=1.11.8
+[0m19:49:23.622429 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m19:49:23.895590 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:49:23.896583 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:49:23.896583 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:49:24.024963 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a7aca325-8251-4a5a-b630-28e85bfa36ad', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D45FF2D90>]}
+[0m19:49:24.066964 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a7aca325-8251-4a5a-b630-28e85bfa36ad', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D47FD8410>]}
+[0m19:49:24.067964 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m19:49:24.312886 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m19:49:24.408697 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:49:24.408697 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:49:24.408697 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:49:24.439234 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a7aca325-8251-4a5a-b630-28e85bfa36ad', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D49544250>]}
+[0m19:49:24.507819 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m19:49:24.510822 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m19:49:24.539070 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a7aca325-8251-4a5a-b630-28e85bfa36ad', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D495813D0>]}
+[0m19:49:24.539070 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros
+[0m19:49:24.542117 [info ] [MainThread]: 
+[0m19:49:24.543106 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:49:24.543106 [info ] [MainThread]: 
+[0m19:49:24.544117 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:49:24.547116 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db'
+[0m19:49:24.654790 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db"
+[0m19:49:24.654790 [debug] [ThreadPool]: On list_dbt_db: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m19:49:24.654790 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:49:27.379304 [debug] [ThreadPool]: Snowflake adapter: Error running SQL: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m19:49:27.380258 [debug] [ThreadPool]: Snowflake adapter: Rolling back transaction.
+[0m19:49:27.381257 [debug] [ThreadPool]: Snowflake adapter: Error running SQL: macro list_schemas
+[0m19:49:27.382257 [debug] [ThreadPool]: Snowflake adapter: Rolling back transaction.
+[0m19:49:27.382257 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:49:27.383574 [debug] [MainThread]: Connection 'list_dbt_db' was left open.
+[0m19:49:27.383574 [debug] [MainThread]: On list_dbt_db: No close available on handle
+[0m19:49:27.383574 [info ] [MainThread]: 
+[0m19:49:27.384585 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 2.84 seconds (2.84s).
+[0m19:49:27.384585 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Database error while listing schemas in database "dbt_db"
+  Database Error
+    250001 (08001): Failed to connect to DB: kohzkvu-fi62827.snowflakecomputing.com:443. Your free trial has ended and all of your virtual warehouses have been suspended. Add billing information in the Snowflake web UI to continue using the full set of Snowflake features.
+[0m19:49:27.385583 [debug] [MainThread]: Command `dbt build` failed at 19:49:27.385583 after 3.85 seconds
+[0m19:49:27.385583 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D40194BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D47FCD150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D49218A10>]}
+[0m19:49:27.386594 [debug] [MainThread]: Flushing usage events
+[0m19:49:28.641879 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:09:16.520997 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A270C290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A270D350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A270D990>]}
+
+
+============================== 20:09:16.524011 | e30b2f4d-b4a9-453f-b026-151e002682c3 ==============================
+[0m20:09:16.524011 [info ] [MainThread]: Running with dbt=1.11.8
+[0m20:09:16.525092 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'invocation_command': 'dbt build', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m20:09:16.782002 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:09:16.782002 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:09:16.782999 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:09:16.913868 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e30b2f4d-b4a9-453f-b026-151e002682c3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A17A73D0>]}
+[0m20:09:16.957423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e30b2f4d-b4a9-453f-b026-151e002682c3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A3788310>]}
+[0m20:09:16.958533 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m20:09:17.188216 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m20:09:17.286064 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:09:17.287073 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m20:09:17.287073 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:09:17.318070 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e30b2f4d-b4a9-453f-b026-151e002682c3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A3797790>]}
+[0m20:09:17.384686 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m20:09:17.386690 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m20:09:17.404688 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e30b2f4d-b4a9-453f-b026-151e002682c3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A516BDD0>]}
+[0m20:09:17.405731 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros
+[0m20:09:17.407687 [info ] [MainThread]: 
+[0m20:09:17.408689 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:09:17.408689 [info ] [MainThread]: 
+[0m20:09:17.409690 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:09:17.413688 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db'
+[0m20:09:17.468217 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db"
+[0m20:09:17.468217 [debug] [ThreadPool]: On list_dbt_db: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m20:09:17.469216 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:09:18.735939 [debug] [ThreadPool]: Snowflake adapter: Error running SQL: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m20:09:18.736943 [debug] [ThreadPool]: Snowflake adapter: Rolling back transaction.
+[0m20:09:18.738969 [debug] [ThreadPool]: Snowflake adapter: Error running SQL: macro list_schemas
+[0m20:09:18.738969 [debug] [ThreadPool]: Snowflake adapter: Rolling back transaction.
+[0m20:09:18.739958 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:09:18.739958 [debug] [MainThread]: Connection 'list_dbt_db' was left open.
+[0m20:09:18.739958 [debug] [MainThread]: On list_dbt_db: No close available on handle
+[0m20:09:18.740956 [info ] [MainThread]: 
+[0m20:09:18.740956 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 1.33 seconds (1.33s).
+[0m20:09:18.741956 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Database error while listing schemas in database "dbt_db"
+  Database Error
+    250001 (08001): Failed to connect to DB: kohzkvu-fi62827.snowflakecomputing.com:443. Multi-factor authentication is required for this account. Log in to Snowsight to enroll.
+[0m20:09:18.742957 [debug] [MainThread]: Command `dbt build` failed at 20:09:18.742957 after 2.30 seconds
+[0m20:09:18.742957 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A2645250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A37A9250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228A5050D90>]}
+[0m20:09:18.742957 [debug] [MainThread]: Flushing usage events
+[0m20:09:20.012223 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:12:33.849643 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213FEE2E010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213FEE2FF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213FEE2D5D0>]}
+
+
+============================== 20:12:33.853643 | bf20bf0f-d5fe-4584-a188-a72d806f9fec ==============================
+[0m20:12:33.853643 [info ] [MainThread]: Running with dbt=1.11.8
+[0m20:12:33.854642 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishah\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\ishah\\Documents\\dbt_projects\\dbt_ecommerce_analytics\\logs'}
+[0m20:12:34.110610 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:12:34.111612 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:12:34.111612 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:12:34.242697 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213FE5FCF90>]}
+[0m20:12:34.283545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213FDE19890>]}
+[0m20:12:34.284551 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m20:12:34.522953 [debug] [MainThread]: checksum: 7d524ac048c2100769df89d592e662e060a73ca564e31bd9c2a37efdfe8d8ab6, vars: {}, profile: , target: , version: 1.11.8
+[0m20:12:34.619564 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:12:34.619564 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m20:12:34.619564 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:12:34.651457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021381254350>]}
+[0m20:12:34.717970 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m20:12:34.719970 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m20:12:34.736971 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021381874310>]}
+[0m20:12:34.737974 [info ] [MainThread]: Found 10 models, 16 data tests, 5 sources, 524 macros
+[0m20:12:34.739987 [info ] [MainThread]: 
+[0m20:12:34.740971 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:12:34.740971 [info ] [MainThread]: 
+[0m20:12:34.741972 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:12:34.745972 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db'
+[0m20:12:34.803489 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db"
+[0m20:12:34.804487 [debug] [ThreadPool]: On list_dbt_db: show terse schemas in database dbt_db
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db"} */
+[0m20:12:34.804487 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:12:36.404243 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.599 seconds
+[0m20:12:36.410245 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_dbt_db_dbt_ecommerce'
+[0m20:12:36.427349 [debug] [ThreadPool]: Using snowflake connection "list_dbt_db_dbt_ecommerce"
+[0m20:12:36.427349 [debug] [ThreadPool]: On list_dbt_db_dbt_ecommerce: show objects in dbt_db.dbt_ecommerce
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "connection_name": "list_dbt_db_dbt_ecommerce"} */;
+[0m20:12:36.428338 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:12:37.981406 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 1.554 seconds
+[0m20:12:37.987146 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021381191590>]}
+[0m20:12:37.993144 [debug] [Thread-2 (]: Began running node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m20:12:37.993144 [debug] [Thread-3 (]: Began running node model.dbt_ecommerce_analytics.stg_customers
+[0m20:12:37.994241 [debug] [Thread-4 (]: Began running node model.dbt_ecommerce_analytics.stg_line_items
+[0m20:12:37.995155 [debug] [Thread-5 (]: Began running node model.dbt_ecommerce_analytics.stg_nations
+[0m20:12:37.994241 [info ] [Thread-2 (]: 1 of 26 START sql clone model dbt_ecommerce.fct_orders_clone ................... [RUN]
+[0m20:12:37.996254 [info ] [Thread-3 (]: 2 of 26 START sql view model dbt_ecommerce.stg_customers ....................... [RUN]
+[0m20:12:37.997144 [info ] [Thread-4 (]: 3 of 26 START sql view model dbt_ecommerce.stg_line_items ...................... [RUN]
+[0m20:12:37.998143 [info ] [Thread-5 (]: 4 of 26 START sql view model dbt_ecommerce.stg_nations ......................... [RUN]
+[0m20:12:37.999173 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.dbt_ecommerce_analytics.fct_orders_clone'
+[0m20:12:37.999533 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.dbt_ecommerce_analytics.stg_customers'
+[0m20:12:37.999533 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.dbt_ecommerce_analytics.stg_line_items'
+[0m20:12:38.000541 [debug] [Thread-5 (]: Acquiring new snowflake connection 'model.dbt_ecommerce_analytics.stg_nations'
+[0m20:12:38.000541 [debug] [Thread-2 (]: Began compiling node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m20:12:38.001547 [debug] [Thread-3 (]: Began compiling node model.dbt_ecommerce_analytics.stg_customers
+[0m20:12:38.001547 [debug] [Thread-4 (]: Began compiling node model.dbt_ecommerce_analytics.stg_line_items
+[0m20:12:38.001547 [debug] [Thread-5 (]: Began compiling node model.dbt_ecommerce_analytics.stg_nations
+[0m20:12:38.075059 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m20:12:38.078012 [debug] [Thread-3 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.stg_customers"
+[0m20:12:38.082115 [debug] [Thread-4 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.stg_line_items"
+[0m20:12:38.085125 [debug] [Thread-5 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.stg_nations"
+[0m20:12:38.086010 [debug] [Thread-2 (]: Began executing node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m20:12:38.092144 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m20:12:38.093143 [debug] [Thread-3 (]: Began executing node model.dbt_ecommerce_analytics.stg_customers
+[0m20:12:38.113143 [debug] [Thread-3 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.stg_customers"
+[0m20:12:38.114145 [debug] [Thread-5 (]: Began executing node model.dbt_ecommerce_analytics.stg_nations
+[0m20:12:38.115145 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_ecommerce_analytics.fct_orders_clone"
+[0m20:12:38.115145 [debug] [Thread-4 (]: Began executing node model.dbt_ecommerce_analytics.stg_line_items
+[0m20:12:38.118250 [debug] [Thread-5 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.stg_nations"
+[0m20:12:38.118250 [debug] [Thread-3 (]: Using snowflake connection "model.dbt_ecommerce_analytics.stg_customers"
+[0m20:12:38.119144 [debug] [Thread-2 (]: On model.dbt_ecommerce_analytics.fct_orders_clone: create or replace transient table dbt_db.dbt_ecommerce.fct_orders_clone
+      clone dbt_ecommerce.fct_orders
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.fct_orders_clone"} */
+[0m20:12:38.121254 [debug] [Thread-4 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.stg_line_items"
+[0m20:12:38.121254 [debug] [Thread-3 (]: On model.dbt_ecommerce_analytics.stg_customers: create or replace   view dbt_db.dbt_ecommerce.stg_customers
+  
+  
+  
+  
+  as (
+    select
+    c_custkey as customer_id,
+    c_name as customer_name,
+    c_nationkey as nation_id,
+    c_acctbal as account_balance
+from snowflake_sample_data.tpch_sf1.customer
+  )
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.stg_customers"} */;
+[0m20:12:38.122144 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m20:12:38.122144 [debug] [Thread-5 (]: Using snowflake connection "model.dbt_ecommerce_analytics.stg_nations"
+[0m20:12:38.123143 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:12:38.123143 [debug] [Thread-4 (]: Using snowflake connection "model.dbt_ecommerce_analytics.stg_line_items"
+[0m20:12:38.125146 [debug] [Thread-5 (]: On model.dbt_ecommerce_analytics.stg_nations: create or replace   view dbt_db.dbt_ecommerce.stg_nations
+  
+  
+  
+  
+  as (
+    select
+    n_nationkey as nation_id,
+    n_name as nation_name,
+    n_regionkey as region_id
+from snowflake_sample_data.tpch_sf1.nation
+  )
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.stg_nations"} */;
+[0m20:12:38.126144 [debug] [Thread-4 (]: On model.dbt_ecommerce_analytics.stg_line_items: create or replace   view dbt_db.dbt_ecommerce.stg_line_items
+  
+  
+  
+  
+  as (
+    select
+    l_orderkey as order_id,
+    l_partkey as part_id,
+    l_suppkey as supplier_id,
+    l_linenumber as line_number,
+    l_quantity as quantity,
+    l_extendedprice as extended_price,
+    l_discount as discount,
+    l_tax as tax,
+    l_returnflag as return_flag,
+    l_linestatus as line_status,
+    l_shipdate as ship_date
+from snowflake_sample_data.tpch_sf1.lineitem
+  )
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.stg_line_items"} */;
+[0m20:12:38.126144 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m20:12:38.127143 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m20:12:39.835766 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.713 seconds
+[0m20:12:39.855805 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213FE88A850>]}
+[0m20:12:39.855805 [info ] [Thread-3 (]: 2 of 26 OK created sql view model dbt_ecommerce.stg_customers .................. [[32mSUCCESS 1[0m in 1.85s]
+[0m20:12:39.856746 [debug] [Thread-3 (]: Finished running node model.dbt_ecommerce_analytics.stg_customers
+[0m20:12:39.856746 [debug] [Thread-3 (]: Began running node model.dbt_ecommerce_analytics.stg_orders
+[0m20:12:39.857697 [info ] [Thread-3 (]: 5 of 26 START sql view model dbt_ecommerce.stg_orders .......................... [RUN]
+[0m20:12:39.858697 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.stg_customers, now model.dbt_ecommerce_analytics.stg_orders)
+[0m20:12:39.858697 [debug] [Thread-3 (]: Began compiling node model.dbt_ecommerce_analytics.stg_orders
+[0m20:12:39.860797 [debug] [Thread-3 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.stg_orders"
+[0m20:12:39.861804 [debug] [Thread-3 (]: Began executing node model.dbt_ecommerce_analytics.stg_orders
+[0m20:12:39.863802 [debug] [Thread-3 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.stg_orders"
+[0m20:12:39.869744 [debug] [Thread-3 (]: Using snowflake connection "model.dbt_ecommerce_analytics.stg_orders"
+[0m20:12:39.870698 [debug] [Thread-3 (]: On model.dbt_ecommerce_analytics.stg_orders: create or replace   view dbt_db.dbt_ecommerce.stg_orders
+  
+  
+  
+  
+  as (
+    select
+    o_orderkey as order_id,
+    o_custkey as customer_id,
+    o_orderstatus as status,
+    o_totalprice as total_price,
+    o_orderdate as order_date,
+    o_orderpriority as priority
+from snowflake_sample_data.tpch_sf1.orders
+  )
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.stg_orders"} */;
+[0m20:12:39.902385 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 1.776 seconds
+[0m20:12:39.905385 [debug] [Thread-5 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021382E5AA10>]}
+[0m20:12:39.905385 [info ] [Thread-5 (]: 4 of 26 OK created sql view model dbt_ecommerce.stg_nations .................... [[32mSUCCESS 1[0m in 1.90s]
+[0m20:12:39.906389 [debug] [Thread-5 (]: Finished running node model.dbt_ecommerce_analytics.stg_nations
+[0m20:12:39.907370 [debug] [Thread-5 (]: Began running node test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa
+[0m20:12:39.907370 [info ] [Thread-5 (]: 6 of 26 START test not_null_stg_customers_customer_id .......................... [RUN]
+[0m20:12:39.908373 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.stg_nations, now test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa)
+[0m20:12:39.909371 [debug] [Thread-5 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa
+[0m20:12:39.918370 [debug] [Thread-5 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa"
+[0m20:12:39.920438 [debug] [Thread-5 (]: Began executing node test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa
+[0m20:12:39.933486 [debug] [Thread-5 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa"
+[0m20:12:39.935370 [debug] [Thread-5 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa"
+[0m20:12:39.935370 [debug] [Thread-5 (]: On test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from dbt_db.dbt_ecommerce.stg_customers
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa"} */
+[0m20:12:39.998279 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.871 seconds
+[0m20:12:40.002275 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213811C8A90>]}
+[0m20:12:40.003173 [info ] [Thread-4 (]: 3 of 26 OK created sql view model dbt_ecommerce.stg_line_items ................. [[32mSUCCESS 1[0m in 2.00s]
+[0m20:12:40.004167 [debug] [Thread-4 (]: Finished running node model.dbt_ecommerce_analytics.stg_line_items
+[0m20:12:40.004167 [debug] [Thread-4 (]: Began running node test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada
+[0m20:12:40.005168 [info ] [Thread-4 (]: 7 of 26 START test unique_stg_customers_customer_id ............................ [RUN]
+[0m20:12:40.006167 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.stg_line_items, now test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada)
+[0m20:12:40.006167 [debug] [Thread-4 (]: Began compiling node test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada
+[0m20:12:40.012169 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada"
+[0m20:12:40.016303 [debug] [Thread-4 (]: Began executing node test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada
+[0m20:12:40.019661 [debug] [Thread-4 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada"
+[0m20:12:40.021678 [debug] [Thread-4 (]: Using snowflake connection "test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada"
+[0m20:12:40.022680 [debug] [Thread-4 (]: On test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    customer_id as unique_field,
+    count(*) as n_records
+
+from dbt_db.dbt_ecommerce.stg_customers
+where customer_id is not null
+group by customer_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada"} */
+[0m20:12:40.437878 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.567 seconds
+[0m20:12:40.440776 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021382E8C3D0>]}
+[0m20:12:40.441825 [info ] [Thread-3 (]: 5 of 26 OK created sql view model dbt_ecommerce.stg_orders ..................... [[32mSUCCESS 1[0m in 0.58s]
+[0m20:12:40.442879 [debug] [Thread-3 (]: Finished running node model.dbt_ecommerce_analytics.stg_orders
+[0m20:12:40.443880 [debug] [Thread-3 (]: Began running node test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53
+[0m20:12:40.444878 [info ] [Thread-3 (]: 8 of 26 START test not_null_stg_nations_nation_id .............................. [RUN]
+[0m20:12:40.445825 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.stg_orders, now test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53)
+[0m20:12:40.446776 [debug] [Thread-3 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53
+[0m20:12:40.453772 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53"
+[0m20:12:40.459772 [debug] [Thread-3 (]: Began executing node test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53
+[0m20:12:40.461825 [debug] [Thread-3 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53"
+[0m20:12:40.462787 [debug] [Thread-3 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53"
+[0m20:12:40.463771 [debug] [Thread-3 (]: On test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select nation_id
+from dbt_db.dbt_ecommerce.stg_nations
+where nation_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53"} */
+[0m20:12:40.567675 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 2.445 seconds
+[0m20:12:40.569671 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213817C7C90>]}
+[0m20:12:40.570686 [info ] [Thread-2 (]: 1 of 26 OK created sql clone model dbt_ecommerce.fct_orders_clone .............. [[32mSUCCESS 1[0m in 2.57s]
+[0m20:12:40.571691 [debug] [Thread-2 (]: Finished running node model.dbt_ecommerce_analytics.fct_orders_clone
+[0m20:12:40.572574 [debug] [Thread-2 (]: Began running node test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13
+[0m20:12:40.572574 [info ] [Thread-2 (]: 9 of 26 START test unique_stg_nations_nation_id ................................ [RUN]
+[0m20:12:40.573570 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.fct_orders_clone, now test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13)
+[0m20:12:40.573570 [debug] [Thread-2 (]: Began compiling node test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13
+[0m20:12:40.577578 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13"
+[0m20:12:40.578577 [debug] [Thread-2 (]: Began executing node test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13
+[0m20:12:40.580578 [debug] [Thread-2 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13"
+[0m20:12:40.597350 [debug] [Thread-2 (]: Using snowflake connection "test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13"
+[0m20:12:40.597350 [debug] [Thread-2 (]: On test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    nation_id as unique_field,
+    count(*) as n_records
+
+from dbt_db.dbt_ecommerce.stg_nations
+where nation_id is not null
+group by nation_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13"} */
+[0m20:12:41.663312 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.199 seconds
+[0m20:12:41.670292 [info ] [Thread-3 (]: 8 of 26 PASS not_null_stg_nations_nation_id .................................... [[32mPASS[0m in 1.22s]
+[0m20:12:41.672190 [debug] [Thread-3 (]: Finished running node test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53
+[0m20:12:41.673190 [debug] [Thread-3 (]: Began running node test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a
+[0m20:12:41.674186 [info ] [Thread-3 (]: 10 of 26 START test not_null_stg_line_items_line_number ........................ [RUN]
+[0m20:12:41.675188 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_stg_nations_nation_id.180023cf53, now test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a)
+[0m20:12:41.676288 [debug] [Thread-3 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a
+[0m20:12:41.679407 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a"
+[0m20:12:41.680295 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 1.745 seconds
+[0m20:12:41.682294 [info ] [Thread-5 (]: 6 of 26 PASS not_null_stg_customers_customer_id ................................ [[32mPASS[0m in 1.77s]
+[0m20:12:41.684317 [debug] [Thread-5 (]: Finished running node test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa
+[0m20:12:41.685371 [debug] [Thread-3 (]: Began executing node test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a
+[0m20:12:41.685371 [debug] [Thread-5 (]: Began running node test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475
+[0m20:12:41.688295 [debug] [Thread-3 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a"
+[0m20:12:41.688295 [info ] [Thread-5 (]: 11 of 26 START test not_null_stg_line_items_order_id ........................... [RUN]
+[0m20:12:41.689295 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_stg_customers_customer_id.e2cfb1f9aa, now test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475)
+[0m20:12:41.691825 [debug] [Thread-3 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a"
+[0m20:12:41.692844 [debug] [Thread-5 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475
+[0m20:12:41.693840 [debug] [Thread-3 (]: On test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select line_number
+from dbt_db.dbt_ecommerce.stg_line_items
+where line_number is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a"} */
+[0m20:12:41.701842 [debug] [Thread-5 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475"
+[0m20:12:41.704847 [debug] [Thread-5 (]: Began executing node test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475
+[0m20:12:41.706836 [debug] [Thread-5 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475"
+[0m20:12:41.707838 [debug] [Thread-5 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475"
+[0m20:12:41.709840 [debug] [Thread-5 (]: On test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from dbt_db.dbt_ecommerce.stg_line_items
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475"} */
+[0m20:12:41.742845 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.144 seconds
+[0m20:12:41.745842 [info ] [Thread-2 (]: 9 of 26 PASS unique_stg_nations_nation_id ...................................... [[32mPASS[0m in 1.17s]
+[0m20:12:41.746838 [debug] [Thread-2 (]: Finished running node test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13
+[0m20:12:41.747950 [debug] [Thread-2 (]: Began running node test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189
+[0m20:12:41.748903 [info ] [Thread-2 (]: 12 of 26 START test accepted_values_stg_orders_status__F__O__P ................. [RUN]
+[0m20:12:41.749838 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.unique_stg_nations_nation_id.df75451a13, now test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189)
+[0m20:12:41.749838 [debug] [Thread-2 (]: Began compiling node test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189
+[0m20:12:41.759836 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189"
+[0m20:12:41.760892 [debug] [Thread-2 (]: Began executing node test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189
+[0m20:12:41.771845 [debug] [Thread-2 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189"
+[0m20:12:41.773836 [debug] [Thread-2 (]: Using snowflake connection "test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189"
+[0m20:12:41.774840 [debug] [Thread-2 (]: On test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        status as value_field,
+        count(*) as n_records
+
+    from dbt_db.dbt_ecommerce.stg_orders
+    group by status
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'F','O','P'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189"} */
+[0m20:12:41.848361 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.824 seconds
+[0m20:12:41.850250 [info ] [Thread-4 (]: 7 of 26 PASS unique_stg_customers_customer_id .................................. [[32mPASS[0m in 1.85s]
+[0m20:12:41.852250 [debug] [Thread-4 (]: Finished running node test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada
+[0m20:12:41.852250 [debug] [Thread-4 (]: Began running node test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5
+[0m20:12:41.853278 [info ] [Thread-4 (]: 13 of 26 START test not_null_stg_orders_customer_id ............................ [RUN]
+[0m20:12:41.854249 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.unique_stg_customers_customer_id.c7614daada, now test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5)
+[0m20:12:41.854249 [debug] [Thread-4 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5
+[0m20:12:41.859247 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5"
+[0m20:12:41.860251 [debug] [Thread-4 (]: Began executing node test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5
+[0m20:12:41.864249 [debug] [Thread-4 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5"
+[0m20:12:41.870261 [debug] [Thread-4 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5"
+[0m20:12:41.871251 [debug] [Thread-4 (]: On test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from dbt_db.dbt_ecommerce.stg_orders
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5"} */
+[0m20:12:42.109200 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.398 seconds
+[0m20:12:42.113206 [info ] [Thread-5 (]: 11 of 26 PASS not_null_stg_line_items_order_id ................................. [[32mPASS[0m in 0.42s]
+[0m20:12:42.115264 [debug] [Thread-5 (]: Finished running node test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475
+[0m20:12:42.116198 [debug] [Thread-5 (]: Began running node test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+[0m20:12:42.116198 [info ] [Thread-5 (]: 14 of 26 START test not_null_stg_orders_order_id ............................... [RUN]
+[0m20:12:42.118202 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_stg_line_items_order_id.428f282475, now test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64)
+[0m20:12:42.118202 [debug] [Thread-5 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+[0m20:12:42.124202 [debug] [Thread-5 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"
+[0m20:12:42.127197 [debug] [Thread-5 (]: Began executing node test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+[0m20:12:42.130197 [debug] [Thread-5 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"
+[0m20:12:42.132198 [debug] [Thread-5 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"
+[0m20:12:42.132198 [debug] [Thread-5 (]: On test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from dbt_db.dbt_ecommerce.stg_orders
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"} */
+[0m20:12:42.235096 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.533 seconds
+[0m20:12:42.237211 [info ] [Thread-3 (]: 10 of 26 PASS not_null_stg_line_items_line_number .............................. [[32mPASS[0m in 0.56s]
+[0m20:12:42.238089 [debug] [Thread-3 (]: Finished running node test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a
+[0m20:12:42.238089 [debug] [Thread-3 (]: Began running node test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a
+[0m20:12:42.239089 [info ] [Thread-3 (]: 15 of 26 START test unique_stg_orders_order_id ................................. [RUN]
+[0m20:12:42.239089 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_stg_line_items_line_number.a55cdfde7a, now test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a)
+[0m20:12:42.240140 [debug] [Thread-3 (]: Began compiling node test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a
+[0m20:12:42.243196 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a"
+[0m20:12:42.244090 [debug] [Thread-3 (]: Began executing node test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a
+[0m20:12:42.247194 [debug] [Thread-3 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a"
+[0m20:12:42.248123 [debug] [Thread-3 (]: Using snowflake connection "test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a"
+[0m20:12:42.249090 [debug] [Thread-3 (]: On test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from dbt_db.dbt_ecommerce.stg_orders
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a"} */
+[0m20:12:42.465337 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 0.593 seconds
+[0m20:12:42.466339 [info ] [Thread-4 (]: 13 of 26 PASS not_null_stg_orders_customer_id .................................. [[32mPASS[0m in 0.61s]
+[0m20:12:42.468234 [debug] [Thread-4 (]: Finished running node test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5
+[0m20:12:42.468234 [debug] [Thread-4 (]: Began running node model.dbt_ecommerce_analytics.int_customers
+[0m20:12:42.469232 [info ] [Thread-4 (]: 16 of 26 START sql view model dbt_ecommerce.int_customers ...................... [RUN]
+[0m20:12:42.469232 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_stg_orders_customer_id.af79d5e4b5, now model.dbt_ecommerce_analytics.int_customers)
+[0m20:12:42.470233 [debug] [Thread-4 (]: Began compiling node model.dbt_ecommerce_analytics.int_customers
+[0m20:12:42.472233 [debug] [Thread-4 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.int_customers"
+[0m20:12:42.478237 [debug] [Thread-4 (]: Began executing node model.dbt_ecommerce_analytics.int_customers
+[0m20:12:42.482244 [debug] [Thread-4 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.int_customers"
+[0m20:12:42.484245 [debug] [Thread-4 (]: Using snowflake connection "model.dbt_ecommerce_analytics.int_customers"
+[0m20:12:42.484245 [debug] [Thread-4 (]: On model.dbt_ecommerce_analytics.int_customers: create or replace   view dbt_db.dbt_ecommerce.int_customers
+  
+  
+  
+  
+  as (
+    select
+    c.customer_id,
+    c.customer_name,
+    c.account_balance,
+    n.nation_name,
+    n.region_id
+from dbt_db.dbt_ecommerce.stg_customers c
+left join dbt_db.dbt_ecommerce.stg_nations n
+on c.nation_id = n.nation_id
+  )
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.int_customers"} */;
+[0m20:12:42.599450 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.823 seconds
+[0m20:12:42.603450 [info ] [Thread-2 (]: 12 of 26 PASS accepted_values_stg_orders_status__F__O__P ....................... [[32mPASS[0m in 0.85s]
+[0m20:12:42.604449 [debug] [Thread-2 (]: Finished running node test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189
+[0m20:12:42.742276 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.609 seconds
+[0m20:12:42.743178 [info ] [Thread-5 (]: 14 of 26 PASS not_null_stg_orders_order_id ..................................... [[32mPASS[0m in 0.63s]
+[0m20:12:42.744289 [debug] [Thread-5 (]: Finished running node test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+[0m20:12:43.099958 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.850 seconds
+[0m20:12:43.100900 [info ] [Thread-3 (]: 15 of 26 PASS unique_stg_orders_order_id ....................................... [[32mPASS[0m in 0.86s]
+[0m20:12:43.101879 [debug] [Thread-3 (]: Finished running node test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a
+[0m20:12:43.135846 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 0.651 seconds
+[0m20:12:43.137848 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021381E34C10>]}
+[0m20:12:43.138847 [info ] [Thread-4 (]: 16 of 26 OK created sql view model dbt_ecommerce.int_customers ................. [[32mSUCCESS 1[0m in 0.67s]
+[0m20:12:43.139849 [debug] [Thread-4 (]: Finished running node model.dbt_ecommerce_analytics.int_customers
+[0m20:12:43.141849 [debug] [Thread-2 (]: Began running node model.dbt_ecommerce_analytics.int_order_items
+[0m20:12:43.142851 [info ] [Thread-2 (]: 17 of 26 START sql view model dbt_ecommerce.int_order_items .................... [RUN]
+[0m20:12:43.143849 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.accepted_values_stg_orders_status__F__O__P.60e3148189, now model.dbt_ecommerce_analytics.int_order_items)
+[0m20:12:43.144850 [debug] [Thread-2 (]: Began compiling node model.dbt_ecommerce_analytics.int_order_items
+[0m20:12:43.148959 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.int_order_items"
+[0m20:12:43.149953 [debug] [Thread-2 (]: Began executing node model.dbt_ecommerce_analytics.int_order_items
+[0m20:12:43.152846 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.int_order_items"
+[0m20:12:43.153846 [debug] [Thread-2 (]: Using snowflake connection "model.dbt_ecommerce_analytics.int_order_items"
+[0m20:12:43.154848 [debug] [Thread-2 (]: On model.dbt_ecommerce_analytics.int_order_items: create or replace   view dbt_db.dbt_ecommerce.int_order_items
+  
+  
+  
+  
+  as (
+    select
+    o.order_id,
+    o.customer_id,
+    o.status,
+    o.order_date,
+    o.priority,
+    c.customer_name,
+    c.nation_name,
+    c.account_balance,
+    l.line_number,
+    l.part_id,
+    l.quantity,
+    l.extended_price,
+    l.discount,
+    l.tax,
+    l.return_flag,
+    round(
+        l.extended_price * (1 - l.discount) * (1 + l.tax), 2
+    ) as net_price
+from dbt_db.dbt_ecommerce.stg_orders o
+left join dbt_db.dbt_ecommerce.stg_line_items l
+    on o.order_id = l.order_id
+left join dbt_db.dbt_ecommerce.int_customers c
+    on o.customer_id = c.customer_id
+  )
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.int_order_items"} */;
+[0m20:12:43.960440 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.805 seconds
+[0m20:12:43.964551 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021382FC0690>]}
+[0m20:12:43.965445 [info ] [Thread-2 (]: 17 of 26 OK created sql view model dbt_ecommerce.int_order_items ............... [[32mSUCCESS 1[0m in 0.82s]
+[0m20:12:43.966438 [debug] [Thread-2 (]: Finished running node model.dbt_ecommerce_analytics.int_order_items
+[0m20:12:43.967439 [debug] [Thread-3 (]: Began running node model.dbt_ecommerce_analytics.dim_customers
+[0m20:12:43.968440 [debug] [Thread-5 (]: Began running node model.dbt_ecommerce_analytics.fct_revenue_by_nation
+[0m20:12:43.968440 [debug] [Thread-4 (]: Began running node model.dbt_ecommerce_analytics.fct_orders
+[0m20:12:43.968440 [info ] [Thread-3 (]: 18 of 26 START sql table model dbt_ecommerce.dim_customers ..................... [RUN]
+[0m20:12:43.969440 [info ] [Thread-5 (]: 20 of 26 START sql table model dbt_ecommerce.fct_revenue_by_nation ............. [RUN]
+[0m20:12:43.970447 [info ] [Thread-4 (]: 19 of 26 START sql table model dbt_ecommerce.fct_orders ........................ [RUN]
+[0m20:12:43.971446 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.unique_stg_orders_order_id.e3b841c71a, now model.dbt_ecommerce_analytics.dim_customers)
+[0m20:12:43.973438 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_stg_orders_order_id.81cfe2fe64, now model.dbt_ecommerce_analytics.fct_revenue_by_nation)
+[0m20:12:43.976442 [debug] [Thread-5 (]: Began compiling node model.dbt_ecommerce_analytics.fct_revenue_by_nation
+[0m20:12:43.976442 [debug] [Thread-3 (]: Began compiling node model.dbt_ecommerce_analytics.dim_customers
+[0m20:12:43.974449 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.int_customers, now model.dbt_ecommerce_analytics.fct_orders)
+[0m20:12:43.980445 [debug] [Thread-5 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.fct_revenue_by_nation"
+[0m20:12:43.982445 [debug] [Thread-3 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.dim_customers"
+[0m20:12:43.983443 [debug] [Thread-4 (]: Began compiling node model.dbt_ecommerce_analytics.fct_orders
+[0m20:12:43.986547 [debug] [Thread-4 (]: Writing injected SQL for node "model.dbt_ecommerce_analytics.fct_orders"
+[0m20:12:43.986547 [debug] [Thread-5 (]: Began executing node model.dbt_ecommerce_analytics.fct_revenue_by_nation
+[0m20:12:43.987444 [debug] [Thread-3 (]: Began executing node model.dbt_ecommerce_analytics.dim_customers
+[0m20:12:43.988444 [debug] [Thread-4 (]: Began executing node model.dbt_ecommerce_analytics.fct_orders
+[0m20:12:44.005163 [debug] [Thread-5 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.fct_revenue_by_nation"
+[0m20:12:44.008163 [debug] [Thread-3 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.dim_customers"
+[0m20:12:44.010163 [debug] [Thread-4 (]: Writing runtime sql for node "model.dbt_ecommerce_analytics.fct_orders"
+[0m20:12:44.012163 [debug] [Thread-5 (]: Using snowflake connection "model.dbt_ecommerce_analytics.fct_revenue_by_nation"
+[0m20:12:44.013163 [debug] [Thread-5 (]: On model.dbt_ecommerce_analytics.fct_revenue_by_nation: create or replace transient table dbt_db.dbt_ecommerce.fct_revenue_by_nation
+    
+    
+    
+    as (
+
+select
+    nation_name,
+    date_trunc('month', order_date) as order_month,
+    sum(net_price)                  as net_revenue,
+    count(distinct order_id)        as total_orders,
+    sum(quantity)                   as total_quantity
+from dbt_db.dbt_ecommerce.int_order_items
+group by 1, 2
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.fct_revenue_by_nation"} */;
+[0m20:12:44.013163 [debug] [Thread-4 (]: Using snowflake connection "model.dbt_ecommerce_analytics.fct_orders"
+[0m20:12:44.014275 [debug] [Thread-4 (]: On model.dbt_ecommerce_analytics.fct_orders: create or replace transient table dbt_db.dbt_ecommerce.fct_orders
+    
+    
+    
+    as (
+
+
+select
+    order_id,
+    customer_id,
+    status,
+    order_date,
+    priority,
+    sum(extended_price)  as gross_revenue,
+    sum(net_price)       as net_revenue,
+    sum(quantity)        as total_quantity,
+    count(line_number)   as total_line_items
+from dbt_db.dbt_ecommerce.int_order_items
+group by 1, 2, 3, 4, 5
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.fct_orders"} */;
+[0m20:12:44.015164 [debug] [Thread-3 (]: Using snowflake connection "model.dbt_ecommerce_analytics.dim_customers"
+[0m20:12:44.016239 [debug] [Thread-3 (]: On model.dbt_ecommerce_analytics.dim_customers: create or replace transient table dbt_db.dbt_ecommerce.dim_customers
+    
+    
+    
+    as (
+
+select
+    customer_id,
+    customer_name,
+    account_balance,
+    nation_name,
+    count(distinct order_id)  as total_orders,
+    sum(net_price)            as total_spend,
+    min(order_date)           as first_order_date,
+    max(order_date)           as last_order_date
+from dbt_db.dbt_ecommerce.int_order_items
+group by 1, 2, 3, 4
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "model.dbt_ecommerce_analytics.dim_customers"} */;
+[0m20:12:49.254279 [debug] [Thread-5 (]: SQL status: SUCCESS 2000 in 5.240 seconds
+[0m20:12:49.257163 [debug] [Thread-5 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213816BF950>]}
+[0m20:12:49.258161 [info ] [Thread-5 (]: 20 of 26 OK created sql table model dbt_ecommerce.fct_revenue_by_nation ........ [[32mSUCCESS 2000[0m in 5.28s]
+[0m20:12:49.259159 [debug] [Thread-5 (]: Finished running node model.dbt_ecommerce_analytics.fct_revenue_by_nation
+[0m20:12:49.260160 [debug] [Thread-2 (]: Began running node test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276
+[0m20:12:49.260160 [info ] [Thread-2 (]: 21 of 26 START test not_null_fct_revenue_by_nation_nation_name ................. [RUN]
+[0m20:12:49.261265 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.int_order_items, now test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276)
+[0m20:12:49.262170 [debug] [Thread-2 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276
+[0m20:12:49.270161 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276"
+[0m20:12:49.276160 [debug] [Thread-2 (]: Began executing node test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276
+[0m20:12:49.280272 [debug] [Thread-2 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276"
+[0m20:12:49.282160 [debug] [Thread-2 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276"
+[0m20:12:49.282160 [debug] [Thread-2 (]: On test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select nation_name
+from dbt_db.dbt_ecommerce.fct_revenue_by_nation
+where nation_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276"} */
+[0m20:12:49.337954 [debug] [Thread-3 (]: SQL status: SUCCESS 99996 in 5.321 seconds
+[0m20:12:49.340839 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021381941310>]}
+[0m20:12:49.342854 [info ] [Thread-3 (]: 18 of 26 OK created sql table model dbt_ecommerce.dim_customers ................ [[32mSUCCESS 99996[0m in 5.37s]
+[0m20:12:49.343843 [debug] [Thread-3 (]: Finished running node model.dbt_ecommerce_analytics.dim_customers
+[0m20:12:49.344965 [debug] [Thread-5 (]: Began running node test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m20:12:49.344965 [debug] [Thread-3 (]: Began running node test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd
+[0m20:12:49.345841 [info ] [Thread-5 (]: 22 of 26 START test not_null_dim_customers_customer_id ......................... [RUN]
+[0m20:12:49.346840 [info ] [Thread-3 (]: 23 of 26 START test unique_dim_customers_customer_id ........................... [RUN]
+[0m20:12:49.347841 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.fct_revenue_by_nation, now test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d)
+[0m20:12:49.347841 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.dim_customers, now test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd)
+[0m20:12:49.348843 [debug] [Thread-5 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m20:12:49.349843 [debug] [Thread-3 (]: Began compiling node test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd
+[0m20:12:49.353838 [debug] [Thread-5 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m20:12:49.359841 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m20:12:49.361838 [debug] [Thread-5 (]: Began executing node test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m20:12:49.362845 [debug] [Thread-3 (]: Began executing node test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd
+[0m20:12:49.364947 [debug] [Thread-5 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m20:12:49.366852 [debug] [Thread-3 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m20:12:49.367837 [debug] [Thread-3 (]: Using snowflake connection "test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m20:12:49.368838 [debug] [Thread-3 (]: On test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    customer_id as unique_field,
+    count(*) as n_records
+
+from dbt_db.dbt_ecommerce.dim_customers
+where customer_id is not null
+group by customer_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd"} */
+[0m20:12:49.368838 [debug] [Thread-5 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m20:12:49.370837 [debug] [Thread-5 (]: On test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from dbt_db.dbt_ecommerce.dim_customers
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d"} */
+[0m20:12:49.400095 [debug] [Thread-4 (]: SQL status: SUCCESS 1500000 in 5.385 seconds
+[0m20:12:49.401725 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bf20bf0f-d5fe-4584-a188-a72d806f9fec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213830894D0>]}
+[0m20:12:49.402726 [info ] [Thread-4 (]: 19 of 26 OK created sql table model dbt_ecommerce.fct_orders ................... [[32mSUCCESS 1500000[0m in 5.43s]
+[0m20:12:49.404828 [debug] [Thread-4 (]: Finished running node model.dbt_ecommerce_analytics.fct_orders
+[0m20:12:49.404828 [debug] [Thread-4 (]: Began running node test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b
+[0m20:12:49.405777 [info ] [Thread-4 (]: 24 of 26 START test not_null_fct_orders_customer_id ............................ [RUN]
+[0m20:12:49.406728 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.dbt_ecommerce_analytics.fct_orders, now test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b)
+[0m20:12:49.407726 [debug] [Thread-4 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b
+[0m20:12:49.412835 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b"
+[0m20:12:49.413727 [debug] [Thread-4 (]: Began executing node test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b
+[0m20:12:49.415830 [debug] [Thread-4 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b"
+[0m20:12:49.416726 [debug] [Thread-4 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b"
+[0m20:12:49.416726 [debug] [Thread-4 (]: On test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from dbt_db.dbt_ecommerce.fct_orders
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b"} */
+[0m20:12:49.730837 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.448 seconds
+[0m20:12:49.734850 [info ] [Thread-2 (]: 21 of 26 PASS not_null_fct_revenue_by_nation_nation_name ....................... [[32mPASS[0m in 0.47s]
+[0m20:12:49.735735 [debug] [Thread-2 (]: Finished running node test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276
+[0m20:12:49.735735 [debug] [Thread-2 (]: Began running node test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0
+[0m20:12:49.736785 [info ] [Thread-2 (]: 25 of 26 START test not_null_fct_orders_order_id ............................... [RUN]
+[0m20:12:49.737731 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_fct_revenue_by_nation_nation_name.c7e5819276, now test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0)
+[0m20:12:49.737731 [debug] [Thread-2 (]: Began compiling node test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0
+[0m20:12:49.740731 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0"
+[0m20:12:49.741842 [debug] [Thread-2 (]: Began executing node test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0
+[0m20:12:49.745731 [debug] [Thread-2 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0"
+[0m20:12:49.746729 [debug] [Thread-2 (]: Using snowflake connection "test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0"
+[0m20:12:49.747731 [debug] [Thread-2 (]: On test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from dbt_db.dbt_ecommerce.fct_orders
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0"} */
+[0m20:12:49.760730 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.390 seconds
+[0m20:12:49.762733 [info ] [Thread-5 (]: 22 of 26 PASS not_null_dim_customers_customer_id ............................... [[32mPASS[0m in 0.42s]
+[0m20:12:49.763739 [debug] [Thread-5 (]: Finished running node test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m20:12:49.763739 [debug] [Thread-5 (]: Began running node test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5
+[0m20:12:49.764731 [info ] [Thread-5 (]: 26 of 26 START test unique_fct_orders_order_id ................................. [RUN]
+[0m20:12:49.764731 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly test.dbt_ecommerce_analytics.not_null_dim_customers_customer_id.dd91cd1c8d, now test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5)
+[0m20:12:49.765732 [debug] [Thread-5 (]: Began compiling node test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5
+[0m20:12:49.768730 [debug] [Thread-5 (]: Writing injected SQL for node "test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5"
+[0m20:12:49.769732 [debug] [Thread-5 (]: Began executing node test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5
+[0m20:12:49.771731 [debug] [Thread-5 (]: Writing runtime sql for node "test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5"
+[0m20:12:49.772730 [debug] [Thread-5 (]: Using snowflake connection "test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5"
+[0m20:12:49.772730 [debug] [Thread-5 (]: On test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from dbt_db.dbt_ecommerce.fct_orders
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.8", "profile_name": "dbt_ecommerce_analytics", "target_name": "dev", "node_id": "test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5"} */
+[0m20:12:49.813691 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 0.396 seconds
+[0m20:12:49.817797 [info ] [Thread-4 (]: 24 of 26 PASS not_null_fct_orders_customer_id .................................. [[32mPASS[0m in 0.41s]
+[0m20:12:49.819694 [debug] [Thread-4 (]: Finished running node test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b
+[0m20:12:49.918516 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.549 seconds
+[0m20:12:49.922460 [info ] [Thread-3 (]: 23 of 26 PASS unique_dim_customers_customer_id ................................. [[32mPASS[0m in 0.57s]
+[0m20:12:49.923458 [debug] [Thread-3 (]: Finished running node test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd
+[0m20:12:50.157260 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.409 seconds
+[0m20:12:50.158260 [info ] [Thread-2 (]: 25 of 26 PASS not_null_fct_orders_order_id ..................................... [[32mPASS[0m in 0.42s]
+[0m20:12:50.159261 [debug] [Thread-2 (]: Finished running node test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0
+[0m20:12:50.344088 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.571 seconds
+[0m20:12:50.348139 [info ] [Thread-5 (]: 26 of 26 PASS unique_fct_orders_order_id ....................................... [[32mPASS[0m in 0.58s]
+[0m20:12:50.349037 [debug] [Thread-5 (]: Finished running node test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5
+[0m20:12:50.350031 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:12:50.351032 [debug] [MainThread]: Connection 'list_dbt_db' was left open.
+[0m20:12:50.351032 [debug] [MainThread]: On list_dbt_db: Close
+[0m20:12:50.900284 [debug] [MainThread]: Connection 'list_dbt_db_dbt_ecommerce' was left open.
+[0m20:12:50.901395 [debug] [MainThread]: On list_dbt_db_dbt_ecommerce: Close
+[0m20:12:51.464758 [debug] [MainThread]: Connection 'test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0' was left open.
+[0m20:12:51.465762 [debug] [MainThread]: On test.dbt_ecommerce_analytics.not_null_fct_orders_order_id.4e687af8d0: Close
+[0m20:12:52.045940 [debug] [MainThread]: Connection 'test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd' was left open.
+[0m20:12:52.047837 [debug] [MainThread]: On test.dbt_ecommerce_analytics.unique_dim_customers_customer_id.15c9f1e2fd: Close
+[0m20:12:52.619198 [debug] [MainThread]: Connection 'test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b' was left open.
+[0m20:12:52.620193 [debug] [MainThread]: On test.dbt_ecommerce_analytics.not_null_fct_orders_customer_id.16fe324f7b: Close
+[0m20:12:53.198494 [debug] [MainThread]: Connection 'test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5' was left open.
+[0m20:12:53.199499 [debug] [MainThread]: On test.dbt_ecommerce_analytics.unique_fct_orders_order_id.523ddb6ce5: Close
+[0m20:12:53.768765 [info ] [MainThread]: 
+[0m20:12:53.769664 [info ] [MainThread]: Finished running 1 clone model, 3 table models, 16 data tests, 6 view models in 0 hours 0 minutes and 19.03 seconds (19.03s).
+[0m20:12:53.774659 [debug] [MainThread]: Command end result
+[0m20:12:53.804666 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\manifest.json
+[0m20:12:53.806695 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\semantic_manifest.json
+[0m20:12:53.813210 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishah\Documents\dbt_projects\dbt_ecommerce_analytics\target\run_results.json
+[0m20:12:53.814210 [info ] [MainThread]: 
+[0m20:12:53.815209 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:12:53.816210 [info ] [MainThread]: 
+[0m20:12:53.817209 [info ] [MainThread]: Done. PASS=26 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=26
+[0m20:12:53.818211 [debug] [MainThread]: Command `dbt build` succeeded at 20:12:53.818211 after 20.07 seconds
+[0m20:12:53.819211 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F8014BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F82DF310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F82DF250>]}
+[0m20:12:53.819211 [debug] [MainThread]: Flushing usage events
+[0m20:12:55.365257 [debug] [MainThread]: An error was encountered while trying to flush usage events
